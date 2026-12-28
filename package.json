@@ -1,0 +1,22 @@
+{
+  "name": "pump-launcher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Launch a pump.fun coin with a dev buy and sell it automatically at a profit target",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
